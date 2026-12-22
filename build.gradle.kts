@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm")
+    kotlin("jvm") version "2.5.0"
     id("com.gtnewhorizons.gtnhconvention")
 }
 
